@@ -23,29 +23,42 @@
 
 **Aydın Adnan Menderes Üniversitesi (ADÜ)** Bilgisayar Mühendisliği öğrencisiyim ve **GDG on Campus ADÜ** Yazılım Çekirdek Ekibi üyesiyim. Mobil, masaüstü, web ve IoT projeleri geliştiriyorum. [App Store](https://apps.apple.com/us/developer/ibrahim-temur/id6812348432) ve [Google Play](https://play.google.com/store/apps/developer?id=%C4%B0brahim+Temur) üzerinde yayında uygulamalarım var.
 
-## Öne Çıkan Projeler
+## 🚀 Öne Çıkan Projeler
 
-### [Mac Remote (Desktop Remote)](https://github.com/ibrahimtemur/mac-remote-app)
-Telefonunu Mac için kablosuz trackpad ve klavye olarak kullan, ekranı canlı izle.
-
-- Yerel ağda otomatik eşleşme (Bonjour), QR ile eşleşen ters TCP tüneli üzerinden uzaktan erişim
-- Dokunma hareketleri yerel macOS CoreGraphics olaylarına dönüştürülür
-
-[App Store](https://apps.apple.com/tr/app/desktop-remote/id6812348430?l=tr) • [Google Play](https://play.google.com/store/apps/details?id=com.ibrahimtemur.macremote) • [Kaynak kod](https://github.com/ibrahimtemur/mac-remote-app)
-
-### [GDG Info Session Eşleştirici](https://github.com/ibrahimtemur/info-session)
-Etkinlik katılımcılarını gerçek zamanlı olarak masalara yerleştiren tanışma platformu.
-
-- 8 boyutlu katılımcı profillerine dayanan, yerel takas optimizasyonuyla iyileştirilen eşleştirme
-- Express 5 ve Neon Postgres, eşzamanlı atamalarda güvenlik için advisory lock
-
-[Canlı demo](https://info-session-psi.vercel.app/) • [Kaynak kod](https://github.com/ibrahimtemur/info-session)
-
-### [Canlı Portföyüm](https://github.com/ibrahimtemur/portfoy_app)
-BIST hisseleri, altın ve döviz takibi için Android, iOS, macOS ve Windows'ta çalışan Flutter uygulaması.
-
-### [Diğer projeler](https://ibrahimtemur.github.io/#projects)
-ESP32/ESP8266 otomasyonu ve ASP.NET Core MVC web uygulamaları.
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/ibrahimtemur/mac-remote-app">🍎 Mac Remote</a></h3>
+<p align="center"><b>Mac için kablosuz trackpad, klavye ve ekran yansıtma</b></p>
+<p align="center"><img src="https://img.shields.io/badge/Platform-iOS_%7C_Android_%7C_macOS-0D96F6?style=flat-square&logo=apple&logoColor=white" alt="Platforms" /></p>
+<ul><li>Bonjour ile yerel ağda otomatik eşleşme</li><li>Ters TCP tüneli ve QR eşleşmesiyle uzaktan erişim</li><li>Yerel macOS CoreGraphics girdi olayları</li></ul>
+<p align="center"><a href="https://apps.apple.com/tr/app/desktop-remote/id6812348430?l=tr"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" /></a> <a href="https://play.google.com/store/apps/details?id=com.ibrahimtemur.macremote"><img src="https://img.shields.io/badge/Google_Play-10B981?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" /></a> <a href="https://github.com/ibrahimtemur/mac-remote-app"><img src="https://img.shields.io/badge/GitHub-Kaynak-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Kaynak" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/ibrahimtemur/info-session">☕ GDG Info Session</a></h3>
+<p align="center"><b>Etkinlikler için gerçek zamanlı masa eşleştirme</b></p>
+<p align="center"><img src="https://img.shields.io/badge/Express_5-000000?style=flat-square&logo=express&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/Neon_Postgres-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="Postgres" /></p>
+<ul><li>8 boyutlu katılımcı profilleri</li><li>Yerel takas optimizasyonu</li><li>Eşzamanlılık güvenliği için advisory lock</li></ul>
+<p align="center"><a href="https://info-session-psi.vercel.app/"><img src="https://img.shields.io/badge/Canlı_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Demo" /></a> <a href="https://github.com/ibrahimtemur/info-session"><img src="https://img.shields.io/badge/GitHub-Kaynak-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Kaynak" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/ibrahimtemur/portfoy_app">📊 Canlı Portföyüm</a></h3>
+<p align="center"><b>Yatırım ve varlık takip uygulaması</b></p>
+<p align="center"><img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" /></p>
+<ul><li>BIST hisseleri, altın ve döviz</li><li>Android, iOS, macOS ve Windows</li></ul>
+<p align="center"><a href="https://github.com/ibrahimtemur/portfoy_app"><img src="https://img.shields.io/badge/GitHub-Kaynak-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Kaynak" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://ibrahimtemur.github.io/#projects">⚡ IoT ve Web Sistemleri</a></h3>
+<p align="center"><b>Gömülü donanım ve web uygulamaları</b></p>
+<p align="center"><img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" /> <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" /></p>
+<ul><li>ESP32/ESP8266 otomasyonu</li><li>SQL Server ile ASP.NET Core MVC</li></ul>
+<p align="center"><a href="https://ibrahimtemur.github.io/#projects"><img src="https://img.shields.io/badge/Tüm_Projeler-18181B?style=for-the-badge&logo=githubpages&logoColor=white" alt="Projects" /></a></p>
+</td>
+</tr>
+</table>
 
 ## Teknolojiler
 

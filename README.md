@@ -19,9 +19,40 @@
 
 </div>
 
-## About
+## 👋 About Me
 
-Computer Engineering student at **Aydın Adnan Menderes University (ADÜ)** and Software Core Team member at **GDG on Campus ADÜ**. I build mobile, desktop, web and IoT projects, and I have apps published on the [App Store](https://apps.apple.com/us/developer/ibrahim-temur/id6812348432) and [Google Play](https://play.google.com/store/apps/developer?id=%C4%B0brahim+Temur).
+<div align="center">
+
+<h3>I build apps that go from idea to the store 🚀</h3>
+
+<table>
+<tr>
+<td align="center" width="33%">
+<h3>🎓</h3>
+<b>Computer Engineering</b><br/>
+Aydın Adnan Menderes University
+</td>
+<td align="center" width="33%">
+<h3>🤝</h3>
+<b>GDG on Campus ADÜ</b><br/>
+Software Core Team Member
+</td>
+<td align="center" width="33%">
+<h3>💻</h3>
+<b>What I Build</b><br/>
+Mobile • Desktop • Web • IoT
+</td>
+</tr>
+</table>
+
+<p><b>My apps in the stores</b></p>
+
+<p>
+  <a href="https://apps.apple.com/us/developer/ibrahim-temur/id6812348432"><img src="https://img.shields.io/badge/App_Store-Developer-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" /></a>
+  <a href="https://play.google.com/store/apps/developer?id=%C4%B0brahim+Temur"><img src="https://img.shields.io/badge/Google_Play-Developer-10B981?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" /></a>
+</p>
+
+</div>
 
 ## 🚀 Featured Projects
 

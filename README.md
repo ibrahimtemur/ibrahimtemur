@@ -23,29 +23,42 @@
 
 Computer Engineering student at **Aydın Adnan Menderes University (ADÜ)** and Software Core Team member at **GDG on Campus ADÜ**. I build mobile, desktop, web and IoT projects, and I have apps published on the [App Store](https://apps.apple.com/us/developer/ibrahim-temur/id6812348432) and [Google Play](https://play.google.com/store/apps/developer?id=%C4%B0brahim+Temur).
 
-## Featured Projects
+## 🚀 Featured Projects
 
-### [Mac Remote (Desktop Remote)](https://github.com/ibrahimtemur/mac-remote-app)
-Use your phone as a wireless trackpad and keyboard for your Mac, with live screen mirroring.
-
-- Automatic pairing on the local network (Bonjour), remote access through a reverse TCP tunnel with QR pairing
-- Touch gestures translated into native macOS CoreGraphics events
-
-[App Store](https://apps.apple.com/tr/app/desktop-remote/id6812348430?l=tr) • [Google Play](https://play.google.com/store/apps/details?id=com.ibrahimtemur.macremote) • [Source](https://github.com/ibrahimtemur/mac-remote-app)
-
-### [GDG Info Session Matcher](https://github.com/ibrahimtemur/info-session)
-Event networking platform that assigns participants to tables in real time.
-
-- Matching based on 8-dimensional participant profiles, refined with local swap optimization
-- Express 5 and Neon Postgres, with advisory locks for safe concurrent assignment
-
-[Live demo](https://info-session-psi.vercel.app/) • [Source](https://github.com/ibrahimtemur/info-session)
-
-### [Canlı Portföyüm](https://github.com/ibrahimtemur/portfoy_app)
-Flutter investment tracker for BIST stocks, gold and currencies on Android, iOS, macOS and Windows.
-
-### [More projects](https://ibrahimtemur.github.io/#projects)
-ESP32/ESP8266 automation and ASP.NET Core MVC web applications.
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/ibrahimtemur/mac-remote-app">🍎 Mac Remote</a></h3>
+<p align="center"><b>Wireless trackpad, keyboard and screen mirroring for Mac</b></p>
+<p align="center"><img src="https://img.shields.io/badge/Platform-iOS_%7C_Android_%7C_macOS-0D96F6?style=flat-square&logo=apple&logoColor=white" alt="Platforms" /></p>
+<ul><li>Automatic local pairing with Bonjour</li><li>Remote access via reverse TCP tunnel and QR pairing</li><li>Native macOS CoreGraphics input events</li></ul>
+<p align="center"><a href="https://apps.apple.com/tr/app/desktop-remote/id6812348430?l=tr"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" /></a> <a href="https://play.google.com/store/apps/details?id=com.ibrahimtemur.macremote"><img src="https://img.shields.io/badge/Google_Play-10B981?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" /></a> <a href="https://github.com/ibrahimtemur/mac-remote-app"><img src="https://img.shields.io/badge/GitHub-Source-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/ibrahimtemur/info-session">☕ GDG Info Session</a></h3>
+<p align="center"><b>Real-time table matching for event networking</b></p>
+<p align="center"><img src="https://img.shields.io/badge/Express_5-000000?style=flat-square&logo=express&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/Neon_Postgres-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="Postgres" /></p>
+<ul><li>8-dimensional participant profiles</li><li>Local swap optimization</li><li>Advisory locks for safe concurrency</li></ul>
+<p align="center"><a href="https://info-session-psi.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Demo" /></a> <a href="https://github.com/ibrahimtemur/info-session"><img src="https://img.shields.io/badge/GitHub-Source-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/ibrahimtemur/portfoy_app">📊 Canlı Portföyüm</a></h3>
+<p align="center"><b>Investment and asset tracker</b></p>
+<p align="center"><img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" /></p>
+<ul><li>BIST stocks, gold and currencies</li><li>Android, iOS, macOS and Windows</li></ul>
+<p align="center"><a href="https://github.com/ibrahimtemur/portfoy_app"><img src="https://img.shields.io/badge/GitHub-Source-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://ibrahimtemur.github.io/#projects">⚡ IoT &amp; Web Systems</a></h3>
+<p align="center"><b>Embedded hardware and web applications</b></p>
+<p align="center"><img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" /> <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" /></p>
+<ul><li>ESP32/ESP8266 automation</li><li>ASP.NET Core MVC with SQL Server</li></ul>
+<p align="center"><a href="https://ibrahimtemur.github.io/#projects"><img src="https://img.shields.io/badge/All_Projects-18181B?style=for-the-badge&logo=githubpages&logoColor=white" alt="Projects" /></a></p>
+</td>
+</tr>
+</table>
 
 ## Tech Stack
 

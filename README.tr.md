@@ -19,9 +19,40 @@
 
 </div>
 
-## Hakkımda
+## 👋 Hakkımda
 
-**Aydın Adnan Menderes Üniversitesi (ADÜ)** Bilgisayar Mühendisliği öğrencisiyim ve **GDG on Campus ADÜ** Yazılım Çekirdek Ekibi üyesiyim. Mobil, masaüstü, web ve IoT projeleri geliştiriyorum. [App Store](https://apps.apple.com/us/developer/ibrahim-temur/id6812348432) ve [Google Play](https://play.google.com/store/apps/developer?id=%C4%B0brahim+Temur) üzerinde yayında uygulamalarım var.
+<div align="center">
+
+<h3>Fikirden mağazaya uzanan uygulamalar geliştiriyorum 🚀</h3>
+
+<table>
+<tr>
+<td align="center" width="33%">
+<h3>🎓</h3>
+<b>Bilgisayar Mühendisliği</b><br/>
+Aydın Adnan Menderes Üniversitesi
+</td>
+<td align="center" width="33%">
+<h3>🤝</h3>
+<b>GDG on Campus ADÜ</b><br/>
+Yazılım Çekirdek Ekibi Üyesi
+</td>
+<td align="center" width="33%">
+<h3>💻</h3>
+<b>Neler Geliştiriyorum</b><br/>
+Mobil • Masaüstü • Web • IoT
+</td>
+</tr>
+</table>
+
+<p><b>Mağazalardaki uygulamalarım</b></p>
+
+<p>
+  <a href="https://apps.apple.com/us/developer/ibrahim-temur/id6812348432"><img src="https://img.shields.io/badge/App_Store-Developer-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" /></a>
+  <a href="https://play.google.com/store/apps/developer?id=%C4%B0brahim+Temur"><img src="https://img.shields.io/badge/Google_Play-Developer-10B981?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" /></a>
+</p>
+
+</div>
 
 ## 🚀 Öne Çıkan Projeler
 
